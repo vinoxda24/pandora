@@ -18,7 +18,7 @@ android {
     compileSdk = 34
 
     defaultConfig {
-        applicationId = "com.multimuse.ai"
+        applicationId = "com.pandora.multi"
         minSdk = 26
         targetSdk = 34
         versionCode = 237
