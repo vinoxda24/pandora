@@ -21,8 +21,8 @@ android {
         applicationId = "com.pandora.multi"
         minSdk = 26
         targetSdk = 34
-        versionCode = 237
-        versionName = "1.9.198"
+        versionCode = 1
+        versionName = "0.1.0"
     }
 
     signingConfigs {

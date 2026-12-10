@@ -2863,8 +2863,8 @@ private fun MessageBubble(
                             bottomStart = 18.dp,
                             bottomEnd = 18.dp
                         ),
-                        color = if (telegram) Color(0xFF182533) else MuseColors.SurfaceWhite,
-                        border = if (telegram) null else BorderStroke(1.5.dp, MuseColors.Teal)
+                        color = if (telegram) Color.White.copy(alpha = 0.30f) else MuseColors.SurfaceWhite,
+                        border = if (telegram) BorderStroke(1.dp, Color.White.copy(alpha = 0.65f)) else BorderStroke(1.5.dp, MuseColors.Teal)
                     ) {
                         if (telegram) {
                             Column(
@@ -2955,8 +2955,8 @@ private fun MessageBubble(
                         bottomStart = 18.dp,
                         bottomEnd = 4.dp
                     ),
-                    color = if (telegram) Color(0xFF2B5278) else MuseColors.Teal,
-                    border = if (telegram) null else BorderStroke(1.5.dp, MuseColors.Teal)
+                    color = if (telegram) Color(0xFF2AABEE).copy(alpha = 0.42f) else MuseColors.Teal,
+                    border = if (telegram) BorderStroke(1.dp, Color.White.copy(alpha = 0.65f)) else BorderStroke(1.5.dp, MuseColors.Teal)
                 ) {
                     if (telegram) {
                         Column(
