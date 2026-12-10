@@ -368,7 +368,7 @@ object MuseColors {
     val OrangeBg = Color(0xFF2E2113)
     val OrangeInk = Color(0xFFFFC79B)
 
-    val BorderSubtle = Color(0xFF21303F)
+    val BorderSubtle = Color.White.copy(alpha = 0.50f)
     val BorderStrong = Color(0xFF2E4256)
 
     // Dark workspace tokens for WebView screen (muse.ai)
@@ -395,8 +395,8 @@ object MuseColors {
     fun applyTheme(theme: MuseTheme) {
         val p = ThemePalettes[theme] ?: return
         CanvasBg = p.canvasBg
-        SurfaceWhite = p.surfaceWhite
-        SurfaceSand = p.surfaceSand
+        SurfaceWhite = p.surfaceWhite.copy(alpha = 0.55f)
+        SurfaceSand = p.surfaceSand.copy(alpha = 0.45f)
         Teal = p.teal
         TealDeep = p.tealDeep
         TealSoft = p.tealSoft
